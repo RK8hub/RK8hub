@@ -37,8 +37,14 @@ const stars = repos.reduce((sum, repo) => sum + repo.stargazers_count, 0);
 const totalBytes = Object.values(languages).reduce((a, b) => a + b, 0);
 const top = Object.entries(languages)
   .sort((a, b) => b[1] - a[1])
-  .slice(0, 5)
+  .slice(0, 6)
   .map(([name, bytes]) => ({ name, pct: totalBytes ? (bytes / totalBytes) * 100 : 0 }));
+
+// Colores oficiales de GitHub Linguist; si falla la descarga se usa el color del texto.
+const langColors = await fetch("https://raw.githubusercontent.com/ozh/github-colors/master/colors.json")
+  .then((res) => (res.ok ? res.json() : {}))
+  .catch(() => ({}));
+const langColor = (name) => langColors[name]?.color ?? null;
 
 const projects = [
   { repo: "RK8hub/EquipTracker", name: "EquipTracker", blurb: "Inventario de TI: equipos, operadores, asignaciones e incidencias" },
@@ -87,14 +93,12 @@ function statsCard(theme) {
 
 function langsCard(theme) {
   const body = [
-    `<text x="28" y="42" font-size="11" letter-spacing="2" fill="${theme.muted}">LENGUAJES</text>`,
+    `<text x="28" y="44" font-size="11" letter-spacing="2" fill="${theme.muted}">LENGUAJES</text>`,
     ...top.map(({ name, pct }, i) => {
-      const y = 78 + i * 24;
-      const width = Math.max(2, (pct / 100) * 404);
-      return `<text x="28" y="${y}" font-size="12.5" fill="${theme.text}">${esc(name)}</text>
-<text x="432" y="${y}" text-anchor="end" font-size="11.5" fill="${theme.muted}">${pct.toFixed(1)}%</text>
-<rect x="28" y="${y + 7}" width="404" height="4" rx="2" fill="${theme.track}"/>
-<rect x="28" y="${y + 7}" width="${width.toFixed(1)}" height="4" rx="2" fill="${theme.text}"/>`;
+      const y = 78 + i * 20;
+      return `<circle cx="33" cy="${y - 4}" r="5" fill="${langColor(name) ?? theme.muted}"/>
+<text x="46" y="${y}" font-size="12.5" fill="${theme.muted}">${esc(name)}</text>
+<text x="432" y="${y}" text-anchor="end" font-size="11.5" fill="${theme.muted}">${pct.toFixed(1)}%</text>`;
     }),
   ].join("\n");
   return shell(theme, "Lenguajes más usados por RK8hub", body);
@@ -113,7 +117,7 @@ function wrap(text, max) {
   return lines;
 }
 
-function repoCard(project, theme) {
+function repoCard(project, theme = themes.dark) {
   const lines = wrap(project.blurb, 62);
   if (lines.length > 2) {
     lines.length = 2;
@@ -123,7 +127,7 @@ function repoCard(project, theme) {
   const body = [
     `<text x="28" y="38" font-size="17" font-weight="700" fill="${theme.text}">${esc(project.name)}</text>`,
     ...lines.map((line, i) => `<text x="28" y="${66 + i * 20}" font-size="12" fill="${theme.muted}">${esc(line)}</text>`),
-    `<circle cx="32" cy="106" r="4" fill="${theme.text}"/>`,
+    `<circle cx="32" cy="106" r="4" fill="${langColor(project.language) ?? theme.muted}"/>`,
     `<text x="44" y="110" font-size="11.5" fill="${theme.muted}">${esc(project.language)}</text>`,
     `<text x="432" y="110" text-anchor="end" font-size="11.5" fill="${theme.muted}">★ ${num(project.stars)}</text>`,
   ].join("\n");
@@ -134,10 +138,9 @@ await mkdir(OUT, { recursive: true });
 const files = [];
 for (const [mode, theme] of Object.entries(themes)) {
   files.push([`stats-${mode}.svg`, statsCard(theme)], [`langs-${mode}.svg`, langsCard(theme)]);
-  for (const project of featured) {
-    files.push([`repo-${project.name.toLowerCase()}-${mode}.svg`, repoCard(project, theme)]);
-  }
 }
+// Las tarjetas de proyecto van siempre en oscuro, como las originales del README.
+for (const project of featured) files.push([`repo-${project.name.toLowerCase()}.svg`, repoCard(project)]);
 for (const [name, svg] of files) {
   if (svg.includes("NaN")) throw new Error(`SVG inválido: ${name}`);
   await writeFile(new URL(name, OUT), svg);

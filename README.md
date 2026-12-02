@@ -43,18 +43,12 @@ Desarrollo producto web y herramientas IT bajo la marca [RK8](https://rk8.dev). 
   <tr>
     <td width="50%">
       <a href="https://github.com/RK8hub/EquipTracker">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/repo-equiptracker-dark.svg" />
-          <img src="assets/repo-equiptracker-light.svg" alt="EquipTracker — inventario de TI" />
-        </picture>
+        <img src="assets/repo-equiptracker.svg" alt="EquipTracker — inventario de TI" />
       </a>
     </td>
     <td width="50%">
       <a href="https://github.com/RK8-HQ/PinoleroPrints">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/repo-pinoleroprints-dark.svg" />
-          <img src="assets/repo-pinoleroprints-light.svg" alt="PinoleroPrints — diseño, sublimación e impresión" />
-        </picture>
+        <img src="assets/repo-pinoleroprints.svg" alt="PinoleroPrints — diseño, sublimación e impresión" />
       </a>
     </td>
   </tr>
