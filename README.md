@@ -4,7 +4,7 @@
 
 **Producto web · herramientas IT · Nicaragua**
 
-[![Portafolio](https://img.shields.io/badge/Portafolio-raul.aguilar.rk8.dev-252525?style=for-the-badge&labelColor=555555&logo=globe&logoColor=F2F0EB)](https://raul.aguilar.rk8.dev)
+[![Portafolio](https://img.shields.io/badge/Portafolio-raul.aguilar.rk8.dev-252525?style=for-the-badge&labelColor=555555&logo=globe&logoColor=F2F0EB)](https://raul-aguilar.rk8.dev)
 [![Email](https://img.shields.io/badge/Email-raul_aguilar%40rk8.dev-252525?style=for-the-badge&labelColor=555555&logo=gmail&logoColor=F2F0EB)](mailto:raul_aguilar@rk8.dev)
 
 [![Astro](https://img.shields.io/badge/Astro-ff5a03?style=for-the-badge&logo=astro&logoColor=white)](https://astro.build)
