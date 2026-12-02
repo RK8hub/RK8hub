@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="200" viewBox="0 0 460 200" role="img" aria-label="Estadísticas de GitHub de RK8hub">
+<rect width="460" height="200" rx="10" fill="#F2F0EB"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="28" y="46" font-size="11" letter-spacing="2" fill="#777777">ESTADÍSTICAS</text>
+<line x1="28" y1="66" x2="432" y2="66" stroke="#D8D4CC" stroke-width="1"/>
+<text x="57.5" y="128" text-anchor="middle" font-size="32" font-weight="700" fill="#252525">12</text>
+<text x="57.5" y="154" text-anchor="middle" font-size="11" letter-spacing="1" fill="#777777">REPOSITORIOS</text>
+<text x="172.5" y="128" text-anchor="middle" font-size="32" font-weight="700" fill="#252525">4</text>
+<text x="172.5" y="154" text-anchor="middle" font-size="11" letter-spacing="1" fill="#777777">ESTRELLAS</text>
+<text x="287.5" y="128" text-anchor="middle" font-size="32" font-weight="700" fill="#252525">6</text>
+<text x="287.5" y="154" text-anchor="middle" font-size="11" letter-spacing="1" fill="#777777">LENGUAJES</text>
+<text x="402.5" y="128" text-anchor="middle" font-size="32" font-weight="700" fill="#252525">0</text>
+<text x="402.5" y="154" text-anchor="middle" font-size="11" letter-spacing="1" fill="#777777">SEGUIDORES</text>
+</g>
+</svg>

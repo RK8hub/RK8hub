@@ -4,7 +4,7 @@
 
 **Producto web · herramientas IT · Nicaragua**
 
-[![Portafolio](https://img.shields.io/badge/Portafolio-raul-aguilar.rk8.dev-252525?style=for-the-badge&labelColor=555555&logo=globe&logoColor=F2F0EB)](https://raul-aguilar.rk8.dev)
+[![Portafolio](https://img.shields.io/badge/Portafolio-raul--aguilar.rk8.dev-252525?style=for-the-badge&labelColor=555555&logo=globe&logoColor=F2F0EB)](https://raul-aguilar.rk8.dev)
 [![Email](https://img.shields.io/badge/Email-raul_aguilar%40rk8.dev-252525?style=for-the-badge&labelColor=555555&logo=gmail&logoColor=F2F0EB)](mailto:raul_aguilar@rk8.dev)
 
 [![Astro](https://img.shields.io/badge/Astro-ff5a03?style=for-the-badge&logo=astro&logoColor=white)](https://astro.build)
@@ -24,14 +24,14 @@ Desarrollo producto web y herramientas IT bajo la marca [RK8](https://rk8.dev). 
   <tr>
     <td width="50%">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=RK8hub&amp;show_icons=true&amp;title_color=F2F0EB&amp;icon_color=F2F0EB&amp;text_color=A5A5A5&amp;bg_color=141414&amp;hide_border=true&amp;hide_title=true&amp;hide_rank=true&amp;disable_animations=true&amp;v=7" />
-        <img src="https://github-readme-stats.vercel.app/api?username=RK8hub&amp;show_icons=true&amp;title_color=252525&amp;icon_color=252525&amp;text_color=777777&amp;bg_color=F2F0EB&amp;hide_border=true&amp;hide_title=true&amp;hide_rank=true&amp;disable_animations=true&amp;v=7" alt="Estadísticas de GitHub" />
+        <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
+        <img src="assets/stats-light.svg" alt="Estadísticas de GitHub" />
       </picture>
     </td>
     <td width="50%">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=RK8hub&amp;layout=compact&amp;title_color=F2F0EB&amp;text_color=A5A5A5&amp;bg_color=141414&amp;hide_border=true&amp;v=3" />
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RK8hub&amp;layout=compact&amp;title_color=252525&amp;text_color=777777&amp;bg_color=F2F0EB&amp;hide_border=true&amp;v=3" alt="Lenguajes más usados" />
+        <source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg" />
+        <img src="assets/langs-light.svg" alt="Lenguajes más usados" />
       </picture>
     </td>
   </tr>
@@ -39,8 +39,26 @@ Desarrollo producto web y herramientas IT bajo la marca [RK8](https://rk8.dev). 
 
 ## 01 — Proyectos destacados
 
-[![EquipTracker](https://github-readme-stats.vercel.app/api/pin/?username=RK8hub&repo=EquipTracker&title_color=F2F0EB&text_color=A5A5A5&bg_color=141414&hide_border=true&v=3)](https://github.com/RK8hub/EquipTracker)
-[![PinoleroPrints](https://github-readme-stats.vercel.app/api/pin/?username=RK8-HQ&repo=PinoleroPrints&title_color=F2F0EB&text_color=A5A5A5&bg_color=141414&hide_border=true&v=3)](https://github.com/RK8-HQ/PinoleroPrints)
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/RK8hub/EquipTracker">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/repo-equiptracker-dark.svg" />
+          <img src="assets/repo-equiptracker-light.svg" alt="EquipTracker — inventario de TI" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/RK8-HQ/PinoleroPrints">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/repo-pinoleroprints-dark.svg" />
+          <img src="assets/repo-pinoleroprints-light.svg" alt="PinoleroPrints — diseño, sublimación e impresión" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
 | Proyecto | Qué resuelve | Sitio |
 | --- | --- | --- |
